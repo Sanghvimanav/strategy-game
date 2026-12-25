@@ -30,3 +30,17 @@ The update script handles this automatically, but be aware if you ever clear the
 ### No Lint Tool
 
 This project uses GDScript (not TypeScript/Python), and there is no separate linter configured. The Godot compiler itself catches parse and type errors when running tests or importing.
+
+## Agent skills
+
+### Issue tracker
+
+Use GitHub Issues in `Sanghvimanav/strategy-game`. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Use the five default triage labels. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+The game uses a single-context layout with one glossary and shared decision records. See `docs/agents/domain.md`.
